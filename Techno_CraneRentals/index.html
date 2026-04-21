@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techno Crane Rentals - Professional Crane Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-yellow: #FDB913;
+            --dark-gray: #1F2937;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, rgba(31, 41, 55, 0.75) 0%, rgba(55, 65, 81, 0.75) 100%), url('hero-crane.jpg') center/cover no-repeat;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        
+        .btn-yellow {
+            background-color: var(--primary-yellow);
+            color: var(--dark-gray);
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-yellow:hover {
+            background-color: #FCC107;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(253, 185, 19, 0.3);
+        }
+        
+        .crane-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .crane-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+        
+        .yellow-accent {
+            border-top: 4px solid var(--primary-yellow);
+        }
+        
+        nav {
+            background: white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: var(--primary-yellow);
+        }
+        
+        .section {
+            scroll-margin-top: 80px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            background: linear-gradient(135deg, var(--primary-yellow), #FCC107);
+            height: 250px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--dark-gray);
+            font-weight: 600;
+            text-align: center;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item[src] {
+            background: none;
+            padding: 0;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(253, 185, 19, 0.3);
+        }
+        
+        .stat-box {
+            text-align: center;
+            padding: 30px;
+            background: #F9FAFB;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary-yellow);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-yellow);
+        }
+        
+        footer {
+            background: var(--dark-gray);
+            color: white;
+        }
+        
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="scroll-smooth">
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#home" class="flex items-center gap-2 hover:opacity-80 transition">
+                    <img src="logo.png" alt="Techno Crane Rentals Logo" class="h-20">
+                    <span class="text-xl font-bold text-gray-800 hidden md:inline">Techno Crane Rentals</span>
+                </a>
+                
+                <div class="hidden md:flex gap-8">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#services" class="nav-link">Services</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                
+                <button class="md:hidden text-gray-800">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="section hero-section">
+        <div class="max-w-7xl mx-auto px-4 w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Professional Crane Rental Services
+                    </h1>
+                    <p class="text-xl text-gray-300 mb-8">
+                        Techno Crane Rentals delivers premium crane solutions with decades of expertise. From power projects to construction, we've got you covered across India and Bhutan.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="btn-yellow px-8 py-4 rounded-lg text-lg hover:shadow-lg" onclick="document.getElementById('contact').scrollIntoView()">
+                            Contact Us Now
+                        </button>
+                        <button class="px-8 py-4 rounded-lg text-lg border-2 border-white text-white font-semibold hover:bg-white hover:text-gray-800 transition" onclick="document.getElementById('about').scrollIntoView()">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Cranes Section -->
+    <section id="services" class="section py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Our Crane Fleet</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Crane 1 -->
+                <div class="crane-card yellow-accent">
+                    <img src="25farana.jpg" alt="25 Ton Farana (ACE) Crane" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">25 Ton Farana (ACE) Crane</h3>
+                        <p class="text-gray-600 mb-6">
+                            High-capacity mobile crane perfect for heavy lifting operations, structural work, and industrial applications.
+                        </p>
+                        <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Capacity:</strong> 25 Tons</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Type:</strong> Mobile Crane</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Reach:</strong> 30+ meters</li>
+                        </ul>
+                        <button class="btn-yellow w-full py-2 rounded-lg text-sm" onclick="document.getElementById('contact').scrollIntoView()">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Crane 2 -->
+                <div class="crane-card yellow-accent">
+                    <img src="ph400.jpg" alt="P&H T-400XL Crane" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">P&H T-400XL Crane</h3>
+                        <p class="text-gray-600 mb-6">
+                            Heavy-duty tower crane designed for major construction and infrastructure projects with superior load capacity.
+                        </p>
+                        <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Capacity:</strong> 40+ Tons</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Type:</strong> Tower Crane</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Height:</strong> 100+ meters</li>
+                        </ul>
+                        <button class="btn-yellow w-full py-2 rounded-lg text-sm" onclick="document.getElementById('contact').scrollIntoView()">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Crane 3 -->
+                <div class="crane-card yellow-accent">
+                    <img src="14hydra.jpg" alt="14 Ton Hydra (ACE) Crane" class="w-full h-48 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">14 Ton Hydra (ACE) Crane</h3>
+                        <p class="text-gray-600 mb-6">
+                            Compact and powerful mobile crane perfect for diverse applications, offering excellent maneuverability and precision.
+                        </p>
+                        <ul class="text-sm text-gray-700 space-y-2 mb-6">
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Capacity:</strong> 14 Tons</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Type:</strong> Mobile Crane</li>
+                            <li><i class="fas fa-check text-yellow-400 mr-2"></i><strong>Reach:</strong> 25+ meters</li>
+                        </ul>
+                        <button class="btn-yellow w-full py-2 rounded-lg text-sm" onclick="document.getElementById('contact').scrollIntoView()">
+                            Inquire Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Gallery</h2>
+            
+            <div class="gallery-grid">
+                <img src="gallery1.jpg" alt="Gallery Image 1" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery2.jpg" alt="Gallery Image 2" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery3.jpg" alt="Gallery Image 3" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery4.jpg" alt="Gallery Image 4" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery5.jpg" alt="Gallery Image 5" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery6.jpg" alt="Gallery Image 6" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery7.jpg" alt="Gallery Image 7" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery8.jpg" alt="Gallery Image 8" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery9.jpg" alt="Gallery Image 9" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery10.jpg" alt="Gallery Image 10" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery11.jpg" alt="Gallery Image 11" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+                <img src="gallery12.jpg" alt="Gallery Image 12" class="gallery-item rounded-lg object-cover cursor-pointer hover:scale-105 transition">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">Why Choose Techno Crane Rentals?</h2>
+            
+            <div class="grid md:grid-cols-4 gap-8 mb-16">
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <p class="text-gray-700 font-semibold">Years of Excellence</p>
+                    <p class="text-gray-600 text-sm mt-2">Since 1974</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">2</div>
+                    <p class="text-gray-700 font-semibold">Countries Served</p>
+                    <p class="text-gray-600 text-sm mt-2">India & Bhutan</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">1000+</div>
+                    <p class="text-gray-700 font-semibold">Projects Completed</p>
+                    <p class="text-gray-600 text-sm mt-2">Power & Construction</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100%</div>
+                    <p class="text-gray-700 font-semibold">Safety Record</p>
+                    <p class="text-gray-600 text-sm mt-2">ISO Certified</p>
+                </div>
+            </div>
+
+            <div class="bg-white p-12 rounded-xl border-l-4 border-yellow-400">
+                <p class="text-gray-700 text-lg leading-relaxed">
+                    <strong>Techno</strong>, established in 1974 under Techno Trade, is a reputed engineering firm with a proven track record across India and Bhutan. We specialize in hydro power projects including design, erection, commissioning, and modernization of turbine and mechanical systems. With decades of experience and trusted collaborations with major organizations, we deliver high-quality, end-to-end solutions in power engineering across electrical, mechanical, and instrumentation domains.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Contact Us</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Phone -->
+                <div class="bg-white p-8 rounded-xl text-center border-t-4 border-yellow-400 shadow-md hover:shadow-lg transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-yellow-400 rounded-full flex items-center justify-center">
+                        <i class="fas fa-phone text-2xl text-gray-800"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Phone</h3>
+                    <a href="tel:+917908020926" class="text-yellow-500 hover:text-yellow-600 font-semibold">
+                        +91 7908020926
+                    </a>
+                </div>
+
+                <!-- Address -->
+                <div class="bg-white p-8 rounded-xl text-center border-t-4 border-yellow-400 shadow-md hover:shadow-lg transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-yellow-400 rounded-full flex items-center justify-center">
+                        <i class="fas fa-map-marker-alt text-2xl text-gray-800"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Location</h3>
+                    <p class="text-gray-700">
+                        Techno Trade<br>
+                        Sevoke Road<br>
+                        Siliguri, WB 734001
+                    </p>
+                </div>
+
+                <!-- Email Contact -->
+                <div class="bg-white p-8 rounded-xl text-center border-t-4 border-yellow-400 shadow-md hover:shadow-lg transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-yellow-400 rounded-full flex items-center justify-center">
+                        <i class="fas fa-envelope text-2xl text-gray-800"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Email</h3>
+                    <a href="mailto:technocranerentals@gmail.com" class="text-yellow-500 hover:text-yellow-600 font-semibold">
+                        technocranerentals@gmail.com
+                    </a>
+                </div>
+
+                <!-- WhatsApp Contact -->
+                <div class="bg-white p-8 rounded-xl text-center border-t-4 border-yellow-400 shadow-md hover:shadow-lg transition">
+                    <div class="w-16 h-16 mx-auto mb-4 bg-yellow-400 rounded-full flex items-center justify-center">
+                        <i class="fab fa-whatsapp text-2xl text-gray-800"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">WhatsApp</h3>
+                    <p class="text-gray-700 mb-3">
+                        Chat with us directly on WhatsApp for quick support.
+                    </p>
+                    <a href="https://wa.me/917908020926" target="_blank" class="btn-yellow px-6 py-2 rounded-lg text-sm w-full inline-block">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="max-w-3xl mx-auto bg-white p-8 rounded-xl shadow-lg border-l-4 border-yellow-400">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Quick Inquiry Form</h3>
+                <form action="https://formspree.io/f/xbdqapyo" method="POST" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Your Name</label>
+                            <input type="text" name="name" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-yellow-400 focus:outline-none" placeholder="Enter your name" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                            <input type="tel" name="phone" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-yellow-400 focus:outline-none" placeholder="Your phone number" required>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                        <input type="email" name="email" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-yellow-400 focus:outline-none" placeholder="your@email.com" required>
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Crane Type Needed</label>
+                        <select name="crane_type" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-yellow-400 focus:outline-none" required>
+                            <option>Select a crane...</option>
+                            <option>25 Ton Farana (ACE) Crane</option>
+                            <option>P&H T-400XL Crane</option>
+                            <option>14 Ton Hydra (ACE) Crane</option>
+                            <option>Not Sure - Need Consultation</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Project Details</label>
+                        <textarea name="message" class="w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-yellow-400 focus:outline-none" rows="5" placeholder="Tell us about your project..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-yellow w-full py-4 rounded-lg font-bold text-lg hover:shadow-lg">
+                        Submit Inquiry
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <img src="logo.png" alt="Techno Crane Rentals Logo" class="h-10">
+                        <span class="font-bold text-white">Techno Crane Rentals</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">Professional crane rental services since 1974</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4 text-white">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li><a href="#home" class="hover:text-yellow-400 transition">Home</a></li>
+                        <li><a href="#services" class="hover:text-yellow-400 transition">Services</a></li>
+                        <li><a href="#gallery" class="hover:text-yellow-400 transition">Gallery</a></li>
+                        <li><a href="#contact" class="hover:text-yellow-400 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-white">Our Cranes</h4>
+                    <ul class="space-y-2 text-gray-400 text-sm">
+                        <li>25 Ton Farana (ACE)</li>
+                        <li>P&H T-400XL</li>
+                        <li>14 Ton Hydra (ACE)</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4 text-white">Contact Info</h4>
+                    <p class="text-gray-400 text-sm mb-2">
+                        <i class="fas fa-phone mr-2 text-yellow-400"></i>
+                        <a href="tel:+917908020926" class="hover:text-yellow-400 transition">+91 7908020926</a>
+                    </p>
+                    <p class="text-gray-400 text-sm mb-2">
+                        <i class="fas fa-envelope mr-2 text-yellow-400"></i>
+                        <a href="mailto:technocranerentals@gmail.com" class="hover:text-yellow-400 transition">technocranerentals@gmail.com</a>
+                    </p>
+                    <p class="text-gray-400 text-sm">
+                        <i class="fas fa-map-marker-alt mr-2 text-yellow-400"></i>
+                        Siliguri, West Bengal, India
+                    </p>
+                </div>
+            </div>
+
+            <hr class="border-gray-700 my-8">
+
+            <div class="text-center text-gray-400 text-sm">
+                <p>&copy; 2026 Techno Crane Rentals. All rights reserved. | Est. 1974</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
